@@ -1,0 +1,83 @@
+{
+  "preloader": {
+    "loading": "Loading",
+    "tagline": "Cinematic web experiences"
+  },
+  "nav": {
+    "index": "Index",
+    "work": "Work",
+    "about": "About",
+    "approach": "Approach",
+    "contact": "Contact",
+    "available": "Available for projects"
+  },
+  "hero": {
+    "eyebrow": "Italo-Polish developer · Sardegna ↔ Polska · 2026",
+    "titleA": "Crafted",
+    "titleB": "for the",
+    "titleC": "stage.",
+    "subtitle": "Cinematic websites, booking systems, custom dashboards and live integrations for restaurants, beach clubs, villas and shops across Italy and Poland.",
+    "ctaPrimary": "Explore the work",
+    "ctaSecondary": "About me",
+    "scrollHint": "Scroll to enter",
+    "marquee": "Next.js · GSAP · Framer Motion · Three.js · Tailwind · Stripe · Booking · Live ops · API design · CMS · Admin panels · "
+  },
+  "about": {
+    "label": "( About )",
+    "headlineA": "I'm Claudio Taras.",
+    "headlineB": "23. Italo-Polish. Coding since technical high-school.",
+    "p1": "Half Italian, half Polish — raised between Sardegna and Polska. I design and engineer the kind of web that earns silence in the room: cinematic, fast, alive. Every pixel is mine, every animation is hand-tuned, every integration is built from the ground up.",
+    "p2": "I work mostly with hospitality brands that need more than a template — they need an operating system. Booking flows, admin panels, live streaming, social-feed pipelines, payment APIs, multilingual content — all welded together into one experience.",
+    "p3": "I always do more than I should. I never stand still. There is nothing on the web I can't build.",
+    "stats": [
+      { "k": "Years coding", "v": "7+" },
+      { "k": "Live products", "v": "5" },
+      { "k": "Mother tongues", "v": "PL + IT" },
+      { "k": "Stack depth", "v": "Full" }
+    ]
+  },
+  "projects": {
+    "label": "( Selected work )",
+    "headline": "Five live products.",
+    "headlineSub": "One operator. End-to-end.",
+    "viewLive": "Visit live →",
+    "viewCase": "Open case",
+    "close": "Close",
+    "stack": "Stack",
+    "role": "Role",
+    "year": "Year",
+    "highlights": "Highlights",
+    "scopeLabel": "Scope"
+  },
+  "skills": {
+    "label": "( Approach )",
+    "headline": "How the work gets made.",
+    "items": [
+      { "t": "Cinematic motion", "d": "GSAP, ScrollTrigger, Framer Motion and Lenis. Choreography first, code second." },
+      { "t": "Custom systems", "d": "Booking engines, admin panels, CMS, live ops dashboards — built from scratch, not patched together." },
+      { "t": "Integrations", "d": "Stripe, Booking.com sync, Instagram and TikTok feeds, live streams, geolocation, mailing." },
+      { "t": "Multilingual UX", "d": "Six locales, automatic detection, hand-tuned typography per language." },
+      { "t": "Performance", "d": "Sub-second loads, lazy 3D, edge caching, image optimization. Awwwards-grade on a phone." },
+      { "t": "Identity", "d": "No stock, no templates. Every project is custom-illustrated and uniquely composed." }
+    ]
+  },
+  "contact": {
+    "label": "( Contact )",
+    "headlineA": "Building something",
+    "headlineB": "bold?",
+    "subtitle": "Brief me. I'll come back within 24 hours with a plan, a price and a timeline.",
+    "cta": "Write to Claudio",
+    "or": "or",
+    "directEmail": "claudio@taras.dev",
+    "available": "Available for freelance and full-stack engagements"
+  },
+  "footer": {
+    "rights": "All rights reserved",
+    "made": "Hand-coded between Sardegna and Polska",
+    "year": "© 2026"
+  },
+  "lang": {
+    "label": "Language",
+    "auto": "Auto-detected from your region"
+  }
+}

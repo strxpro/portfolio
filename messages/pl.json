@@ -1,0 +1,83 @@
+{
+  "preloader": {
+    "loading": "Ładowanie",
+    "tagline": "Kinowe doświadczenia w sieci"
+  },
+  "nav": {
+    "index": "Indeks",
+    "work": "Realizacje",
+    "about": "O mnie",
+    "approach": "Podejście",
+    "contact": "Kontakt",
+    "available": "Dostępny do projektów"
+  },
+  "hero": {
+    "eyebrow": "Polsko-włoski developer · Sardegna ↔ Polska · 2026",
+    "titleA": "Stworzone",
+    "titleB": "na",
+    "titleC": "scenę.",
+    "subtitle": "Kinowe strony, systemy rezerwacji, panele administracyjne i integracje na żywo dla restauracji, beach barów, willi i sklepów we Włoszech i w Polsce.",
+    "ctaPrimary": "Zobacz realizacje",
+    "ctaSecondary": "O mnie",
+    "scrollHint": "Przewiń aby wejść",
+    "marquee": "Next.js · GSAP · Framer Motion · Three.js · Tailwind · Stripe · Booking · Live ops · API design · CMS · Panele admin · "
+  },
+  "about": {
+    "label": "( O mnie )",
+    "headlineA": "Nazywam się Claudio Taras.",
+    "headlineB": "23 lata. Polsko-włoski. Koduję od technikum.",
+    "p1": "Pół Włoch, pół Polak — wychowany między Sardynią a Polską. Projektuję i programuję taki internet, który wycisza pokój: kinowy, szybki, żywy. Każdy piksel jest mój, każda animacja ręcznie dopracowana, każda integracja zbudowana od zera.",
+    "p2": "Pracuję głównie z markami hospitality, które potrzebują czegoś więcej niż szablonu — potrzebują systemu operacyjnego. Rezerwacje, panele admin, live streaming, kanały social media, integracje płatności, wielojęzyczny content — wszystko spawane w jedną całość.",
+    "p3": "Zawsze robię więcej, niż powinienem. Nigdy się nie zatrzymuję. Nie ma w sieci rzeczy, której nie potrafię zbudować.",
+    "stats": [
+      { "k": "Lata w kodzie", "v": "7+" },
+      { "k": "Produkty live", "v": "5" },
+      { "k": "Języki ojczyste", "v": "PL + IT" },
+      { "k": "Stack", "v": "Pełen" }
+    ]
+  },
+  "projects": {
+    "label": "( Wybrane realizacje )",
+    "headline": "Pięć żywych produktów.",
+    "headlineSub": "Jeden operator. Od zera do końca.",
+    "viewLive": "Wejdź na stronę →",
+    "viewCase": "Otwórz case",
+    "close": "Zamknij",
+    "stack": "Stack",
+    "role": "Rola",
+    "year": "Rok",
+    "highlights": "Najważniejsze",
+    "scopeLabel": "Zakres"
+  },
+  "skills": {
+    "label": "( Podejście )",
+    "headline": "Jak powstaje praca.",
+    "items": [
+      { "t": "Kinowy motion", "d": "GSAP, ScrollTrigger, Framer Motion i Lenis. Najpierw choreografia, potem kod." },
+      { "t": "Systemy custom", "d": "Silniki rezerwacji, panele admin, CMS, dashboardy live — budowane od zera, nie sklejane." },
+      { "t": "Integracje", "d": "Stripe, sync z Booking.com, kanały Instagrama i TikToka, live streaming, geolokalizacja, mailing." },
+      { "t": "Wielojęzyczny UX", "d": "Sześć lokali, automatyczne wykrywanie regionu, typografia dopasowana do języka." },
+      { "t": "Wydajność", "d": "Sub-sekundowy load, lazy 3D, edge caching, optymalizacja obrazów. Klasa Awwwards także na telefonie." },
+      { "t": "Tożsamość", "d": "Zero stocku, zero szablonów. Każdy projekt jest ilustrowany i komponowany unikalnie." }
+    ]
+  },
+  "contact": {
+    "label": "( Kontakt )",
+    "headlineA": "Budujesz coś",
+    "headlineB": "odważnego?",
+    "subtitle": "Zarzuć mi briefem. Wracam w 24h z planem, ceną i timeline'em.",
+    "cta": "Napisz do Claudio",
+    "or": "lub",
+    "directEmail": "claudio@taras.dev",
+    "available": "Dostępny dla freelance i full-stacku"
+  },
+  "footer": {
+    "rights": "Wszelkie prawa zastrzeżone",
+    "made": "Ręcznie kodowane między Sardynią a Polską",
+    "year": "© 2026"
+  },
+  "lang": {
+    "label": "Język",
+    "auto": "Wykryto automatycznie z Twojego regionu"
+  }
+}

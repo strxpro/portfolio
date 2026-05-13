@@ -1,0 +1,83 @@
+{
+  "preloader": {
+    "loading": "Cargando",
+    "tagline": "Experiencias web cinematográficas"
+  },
+  "nav": {
+    "index": "Índice",
+    "work": "Proyectos",
+    "about": "Sobre mí",
+    "approach": "Enfoque",
+    "contact": "Contacto",
+    "available": "Disponible para proyectos"
+  },
+  "hero": {
+    "eyebrow": "Desarrollador italo-polaco · Cerdeña ↔ Polonia · 2026",
+    "titleA": "Construido",
+    "titleB": "para el",
+    "titleC": "escenario.",
+    "subtitle": "Webs cinematográficas, sistemas de reservas, paneles de administración e integraciones en directo para restaurantes, beach clubs, villas y tiendas entre Italia y Polonia.",
+    "ctaPrimary": "Ver proyectos",
+    "ctaSecondary": "Sobre mí",
+    "scrollHint": "Desliza para entrar",
+    "marquee": "Next.js · GSAP · Framer Motion · Three.js · Tailwind · Stripe · Booking · Live ops · API design · CMS · Paneles admin · "
+  },
+  "about": {
+    "label": "( Sobre mí )",
+    "headlineA": "Soy Claudio Taras.",
+    "headlineB": "23 años. Italo-polaco. Programo desde el instituto técnico.",
+    "p1": "Mitad italiano, mitad polaco — crecido entre Cerdeña y Polonia. Diseño y construyo el tipo de web que hace silencio en la sala: cinematográfica, rápida, viva. Cada píxel es mío, cada animación está afinada a mano, cada integración construida desde cero.",
+    "p2": "Trabajo sobre todo con marcas del sector hospitality que necesitan algo más que una plantilla — necesitan un sistema operativo. Reservas, paneles admin, streaming en vivo, feeds sociales, integraciones de pago, contenido multilingüe — todo soldado en una sola experiencia.",
+    "p3": "Siempre hago más de lo que debería. Nunca me detengo. No hay nada en la web que no pueda construir.",
+    "stats": [
+      { "k": "Años programando", "v": "7+" },
+      { "k": "Productos en vivo", "v": "5" },
+      { "k": "Lenguas maternas", "v": "IT + PL" },
+      { "k": "Stack", "v": "Completo" }
+    ]
+  },
+  "projects": {
+    "label": "( Proyectos seleccionados )",
+    "headline": "Cinco productos en vivo.",
+    "headlineSub": "Un solo operador. De principio a fin.",
+    "viewLive": "Visitar sitio →",
+    "viewCase": "Ver caso",
+    "close": "Cerrar",
+    "stack": "Stack",
+    "role": "Rol",
+    "year": "Año",
+    "highlights": "Destacados",
+    "scopeLabel": "Alcance"
+  },
+  "skills": {
+    "label": "( Enfoque )",
+    "headline": "Cómo nace el trabajo.",
+    "items": [
+      { "t": "Motion cinematográfico", "d": "GSAP, ScrollTrigger, Framer Motion y Lenis. Primero la coreografía, luego el código." },
+      { "t": "Sistemas a medida", "d": "Motores de reservas, paneles admin, CMS, dashboards en vivo — construidos desde cero, no ensamblados." },
+      { "t": "Integraciones", "d": "Stripe, sync Booking.com, feeds Instagram y TikTok, streaming en vivo, geolocalización, mailing." },
+      { "t": "UX multilingüe", "d": "Seis idiomas, detección automática, tipografía afinada por lengua." },
+      { "t": "Rendimiento", "d": "Carga sub-segundo, 3D lazy, edge caching, optimización de imágenes. Nivel Awwwards también en móvil." },
+      { "t": "Identidad", "d": "Cero stock, cero plantillas. Cada proyecto está ilustrado y compuesto de forma única." }
+    ]
+  },
+  "contact": {
+    "label": "( Contacto )",
+    "headlineA": "¿Construyendo algo",
+    "headlineB": "audaz?",
+    "subtitle": "Mándame un brief. Vuelvo en 24 horas con plan, precio y timeline.",
+    "cta": "Escribir a Claudio",
+    "or": "o",
+    "directEmail": "claudio@taras.dev",
+    "available": "Disponible para freelance y full-stack"
+  },
+  "footer": {
+    "rights": "Todos los derechos reservados",
+    "made": "Codificado a mano entre Cerdeña y Polonia",
+    "year": "© 2026"
+  },
+  "lang": {
+    "label": "Idioma",
+    "auto": "Detectado automáticamente desde tu región"
+  }
+}
